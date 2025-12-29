@@ -1,0 +1,186 @@
+
+body{
+   background-image: url(u.jpg);
+    background-color: rgb(255, 255, 255);
+   }
+
+
+.nav{
+    margin-top:-100px;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(48, 5, 148, 0.356);
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.btn{
+    font-size: 20px;
+}
+
+/* الحاوية */
+.container {
+  display: flex;/*تجعل عناصر جنب بعض*/
+  justify-content: center;/*منتصف السطر*/
+    /*align-items: center;*منتصف الصفحة*/
+  gap: 30px; /*مسافةبينهما*/
+
+  width: 90%;
+  max-width: 1000px;
+  margin: 60px ;
+}
+
+/* الصناديق */
+.form-box,
+.text-box {
+  flex: 1;
+  background-color: rgba(98, 192, 236, 0.301);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+
+/* الحقول */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* عند مرور الفأرة */
+input:hover,
+textarea:hover {
+  border-color: #af4c96;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+button:hover {
+  background-color: #db73f0;
+}
+
+/* النص */
+.text-box h2 {
+  margin-bottom:15px;
+
+}
+
+.text-box p {
+  line-height: 1;
+}
+.text-box:hover {
+background-color: rgba(55, 5, 102, 0.575);
+}
+
+.class{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.box{
+  width: 150px;
+  height: 150px;
+  background-color: rgb(0, 0, 0);
+  margin: 5px;
+
+}
+.dd{
+  font-size: 150px;
+}
+
+
+
+.box1 {
+  justify-content: center;
+  height: 300px;
+  width: 300px;;
+  max-width: 1000px;
+  margin: 100px auto;
+  background-image:url(u.jpg) ;
+  /*background-color: rgb(137, 137, 175);*/
+  padding: 25px;
+  border-radius: 15px;
+  border: 20px;
+  border-color: white;
+}
+
+.a{
+  color:  rgb(77, 153, 160);
+}
+.b{
+  color: #bf99fcd7;
+ 
+}
+
+.box2{
+  font-size: large;
+  width: 200px;
+  height: 100px;
+  color: rgb(255, 255, 255);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.box3{
+  font-size: large;
+  width: 200px;
+  height: 100px;
+  background: #ccc;
+  color: aquamarine;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.box4{
+  width: 150px;
+  height: 150px;
+  margin: 5px;
+   display: flex;/*تجعل عناصر جنب بعض*/
+  ;/*justify-content: centerمنتصف السطر
+   /* align-items: center;*منتصف الصفحة*/
+ ; /*مسافةبينهما*/
+  width: 90%;
+  max-width: 1000px;
+  margin: 60px auto; 
+    gap: 30px
+}
+.text-box{
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
